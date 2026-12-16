@@ -6,8 +6,7 @@
   "workspaces": [
     "apps/backend",
     "apps/frontend",
-    "packages/database",
-    "packages/shared"
+    "packages/database"
   ],
   "scripts": {
     "dev": "npm run dev --workspace=apps/backend & npm run dev --workspace=apps/frontend",
